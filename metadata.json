@@ -1,0 +1,5 @@
+{
+  "name": "3D Interactive CV/Portfolio",
+  "description": "A visually stunning, magical 3D portfolio application that showcases a user's CV in an interactive rotating cube. Each face of the cube represents a different section of the resume, creating a unique and memorable user experience.",
+  "requestFramePermissions": []
+}

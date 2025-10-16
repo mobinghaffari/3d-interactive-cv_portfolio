@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 17 24 39; /* gray-900 */
+  }
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-gray-900 text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 dark:bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  .liquid-glass {
+    @apply bg-white/10 dark:bg-white/10 backdrop-blur-xl border border-white/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.2)];
+    box-shadow: 0 8px 30px rgba(0,0,0,0.35), inset 0 0 40px rgba(255,255,255,0.06);
+  }
+  .neon {
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.35), inset 0 0 30px rgba(99, 102, 241, 0.08);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+
+
